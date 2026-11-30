@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FILMTOK Backup</title>
+<style>body{margin:0;background:#f5f5f0;color:#1b2923;font:1rem/1.65 system-ui,sans-serif}main{max-width:44rem;margin:4rem auto;padding:0 1.25rem}h1{font-size:clamp(2.4rem,7vw,4rem);line-height:1.05;margin:0 0 1.5rem}h2{margin-top:2rem}a{color:#155345;text-underline-offset:.18em}nav ul{display:flex;flex-wrap:wrap;gap:1rem;list-style:none;padding:0}footer{margin-top:3rem;padding-top:1rem;border-top:1px solid #b8c5bd}</style></head>
+<body><main><h1>FILMTOK Backup</h1>
+<p>FILMTOK Backup ist eine private Anwendung zur Datensicherung und Wiederherstellung. Nach Freigabe verarbeitet sie einen Studio-Export in einer temporären GitHub-Actions-Umgebung und speichert eine mit Restic verschlüsselte Sicherung im Google Drive des autorisierenden Kontos.</p>
+<h2>Zugriff auf Google Drive</h2><p>Die Anwendung nutzt rclone mit dem OAuth-Berechtigungsumfang <code>drive.file</code>. Dieser Zugriff ermöglicht der Anwendung, ihre Sicherungsdateien und Ordner in Google Drive anzulegen und zu verwalten. Die Anwendung nutzt die Dateien zur Sicherung, Integritätsprüfung und Wiederherstellung.</p>
+<h2>Nutzung</h2><p>Der Dienst ist für das autorisierte Konto vorgesehen. Auf dieser Seite findet keine Anmeldung statt. Google verwaltet die Einwilligung und den Widerruf des Drive-Zugriffs.</p>
+<footer><nav aria-label="Informationen"><ul><li><a href="privacy.html">Datenschutzerklärung</a></li><li><a href="https://myaccount.google.com/connections">Google-Verbindungen verwalten</a></li></ul></nav></footer></main></body></html>
